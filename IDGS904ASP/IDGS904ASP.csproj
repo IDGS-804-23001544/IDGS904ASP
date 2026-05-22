@@ -120,11 +120,13 @@
     <Compile Include="App_Start\BundleConfig.cs" />
     <Compile Include="App_Start\FilterConfig.cs" />
     <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Controllers\CinepolisController.cs" />
     <Compile Include="Controllers\HomeController.cs" />
     <Compile Include="Controllers\PruebasController.cs" />
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
+    <Compile Include="Models\Cinepolis.cs" />
     <Compile Include="Models\Persona.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
@@ -182,9 +184,16 @@
     <Content Include="Views\Pruebas\Index.cshtml" />
     <Content Include="Views\Pruebas\Contacto.cshtml" />
     <Content Include="Views\Pruebas\Empleado.cshtml" />
+    <Content Include="Views\Cinepolis\Index.cshtml" />
+    <Content Include="Views\Pruebas\DisplayTemplates\Boolean.cshtml" />
+    <Content Include="Views\Pruebas\DisplayTemplates\DateTime.cshtml" />
+    <Content Include="Views\Pruebas\DisplayTemplates\Persona.cshtml" />
+    <Content Include="Views\Pruebas\EditorTemplates\DateTime.cshtml" />
+    <Content Include="Views\Pruebas\Listas.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />
+    <Folder Include="Content\img\" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Content\bootstrap.rtl.min.css.map" />
